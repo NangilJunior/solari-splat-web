@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Apartamento em Splat</title>
+    <link rel="stylesheet" href="./src/estilo.css" />
+  </head>
+  <body>
+    <canvas id="tela"></canvas>
+
+    <div id="carregando" class="painel">
+      <h1>Apartamento</h1>
+      <p class="sub">Gaussian Splatting da cena Bevy + Solari</p>
+      <div class="barra"><div id="barra-progresso"></div></div>
+      <p id="texto-progresso">Carregando…</p>
+    </div>
+
+    <div id="inicio" class="painel oculto">
+      <h1>Apartamento</h1>
+      <p class="desktop">Clique para entrar.<br /><b>WASD</b> andar · <b>Shift</b> correr · <b>mouse</b> olhar · <b>Esc</b> sair</p>
+      <p class="toque">Toque para entrar.<br />Arraste à <b>esquerda</b> para andar e à <b>direita</b> para olhar.</p>
+      <button id="botao-entrar">Entrar</button>
+    </div>
+
+    <div id="joystick" class="oculto"><div id="joystick-pino"></div></div>
+    <div id="erro" class="painel oculto"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "tCarga": 1.746,
+  "info": {
+    "gpu": "ANGLE (AMD, Vulkan 1.4.354 (AMD Radeon RX 9070 XT (RADV GFX1201) (0x00007550)), radv)",
+    "splats": 2000000,
+    "pos": {
+      "x": 9.2,
+      "z": -0.75
+    }
+  },
+  "andar": {
+    "antes": {
+      "x": 9.2,
+      "z": -0.75
+    },
+    "depois": {
+      "x": 6.799139857014041,
+      "z": -1.9491455470905832
+    },
+    "dist": 2.683669031249146
+  },
+  "colisao": {
+    "pos": {
+      "x": 3.6078370184857063,
+      "z": -3.345843744380937
+    },
+    "livre": true
+  },
+  "salas": [
+    0,
+    150,
+    250,
+    350,
+    450,
+    560,
+    650
+  ],
+  "logs": [
+    "[debug] [vite] connecting...",
+    "[debug] [vite] connected.",
+    "[debug] [vite] connecting...",
+    "[debug] [vite] connected."
+  ]
+}

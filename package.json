@@ -1,0 +1,21 @@
+{
+  "name": "solari-splat-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "comprimir": "splat-transform -w --sog-version 2 ../04_treino/longo/longo_30000.ply -N public/apartamento.sog",
+    "verificar": "node tools/verificar.mjs http://localhost:5173/ verificacao ../02_frames/poses_bevy.json"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "2.4.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playcanvas/splat-transform": "3.11.1",
+    "vite": "8.3.8"
+  }
+}
