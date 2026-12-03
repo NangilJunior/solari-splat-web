@@ -10,18 +10,36 @@
   <body>
     <canvas id="tela"></canvas>
 
-    <div id="carregando" class="painel">
+    <div id="inicio" class="painel">
       <h1>Apartamento</h1>
       <p class="sub">Gaussian Splatting da cena Bevy + Solari</p>
+
+      <div class="opcoes">
+        <div class="opcao">
+          <span class="rotulo">Detalhe</span>
+          <div class="segmentos" id="escolha-detalhe" role="radiogroup" aria-label="Detalhe">
+            <button type="button" data-valor="alto" role="radio">Alto<small>2 mi · 30 MB</small></button>
+            <button type="button" data-valor="medio" role="radio">Médio<small>1 mi · 17 MB</small></button>
+            <button type="button" data-valor="leve" role="radio">Leve<small>500 mil · 10 MB</small></button>
+          </div>
+        </div>
+        <div class="opcao">
+          <span class="rotulo">Resolução</span>
+          <div class="segmentos" id="escolha-resolucao" role="radiogroup" aria-label="Resolução">
+            <button type="button" data-valor="1" role="radio">100%</button>
+            <button type="button" data-valor="0.75" role="radio">75%</button>
+            <button type="button" data-valor="0.5" role="radio">50%</button>
+          </div>
+        </div>
+        <p class="dica">Se ficar lento, baixe a resolução primeiro; se continuar, use menos detalhe.</p>
+      </div>
+
       <div class="barra"><div id="barra-progresso"></div></div>
       <p id="texto-progresso">Carregando…</p>
-    </div>
 
-    <div id="inicio" class="painel oculto">
-      <h1>Apartamento</h1>
-      <p class="desktop">Clique para entrar.<br /><b>WASD</b> andar · <b>Shift</b> correr · <b>mouse</b> olhar · <b>Esc</b> sair</p>
-      <p class="toque">Toque para entrar.<br />Arraste à <b>esquerda</b> para andar e à <b>direita</b> para olhar.</p>
-      <button id="botao-entrar">Entrar</button>
+      <p class="desktop">WASD andar · Shift correr · mouse olhar · Esc volta a este menu</p>
+      <p class="toque">Arraste à <b>esquerda</b> para andar e à <b>direita</b> para olhar.</p>
+      <button id="botao-entrar" disabled>Entrar</button>
     </div>
 
     <div id="joystick" class="oculto"><div id="joystick-pino"></div></div>

@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "comprimir": "splat-transform -w --sog-version 2 ../04_treino/longo/longo_30000.ply -N public/apartamento.sog",
+    "comprimir-leves": "splat-transform -w -N ../04_treino/longo/longo_30000.ply --decimate-adaptive 1000000 /tmp/medio.ply && splat-transform -w --sog-version 2 /tmp/medio.ply public/apartamento_medio.sog && splat-transform -w -N ../04_treino/longo/longo_30000.ply --decimate-adaptive 500000 /tmp/leve.ply && splat-transform -w --sog-version 2 /tmp/leve.ply public/apartamento_leve.sog",
     "verificar": "node tools/verificar.mjs http://localhost:5173/ verificacao ../02_frames/poses_bevy.json"
   },
   "dependencies": {

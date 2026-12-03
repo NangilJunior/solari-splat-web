@@ -14,6 +14,18 @@ three.js + [Spark](https://sparkjs.dev/) a partir de um arquivo `.sog` de 28,5 M
 - **Desktop:** clique em *Entrar*. WASD ou setas para andar, Shift para correr, mouse para olhar e Esc para sair.
 - **Celular:** arraste na metade esquerda da tela para andar e na metade direita para olhar.
 
+## Qualidade
+
+Na tela de entrada (e de novo ao apertar Esc) dá para escolher:
+
+- **Detalhe:** Alto (2 milhões de splats, 30 MB), Médio (1 milhão, 17 MB) ou Leve (500 mil, 10 MB).
+- **Resolução:** 100%, 75% ou 50% da resolução da tela.
+
+Em computadores mais simples, comece baixando a resolução; se ainda ficar lento, reduza o detalhe. A escolha fica
+salva no navegador. Também dá para forçar pela URL: `?detalhe=leve&resolucao=0.5`.
+
+Os níveis Médio e Leve vêm do mesmo treino, decimados com `npm run comprimir-leves`.
+
 ## Rodar localmente
 
 ```sh
